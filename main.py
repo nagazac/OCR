@@ -104,7 +104,7 @@ if __name__ == "__main__":
             print(f"  Position (bbox): {bbox}") # Les 4 coins de la boîte englobante
             print("-" * 30)
     else:
-        print("Aucun texte détecté.")
+        print("Aucun texte détecté!")
 
     print(f"\nL'image annotée a été enregistrée sous : {output_annotated_image}")
     
